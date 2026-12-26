@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Miqat</title>
+<meta name="claude:search" content="Page de présentation de Miqat, une application Windows d'horaires de prière. Montre des captures, un aperçu en direct des horaires par ville avec compte à rebours, et une section de téléchargement pour Windows, Android et iOS. Site sombre, noir et minimaliste.">
+<meta name="description" content="Miqat affiche les horaires de prière en temps réel sur ton PC : compte à rebours, dernier délai de Asr, chourouk, minuit islamique. Sans internet.">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#000000">
+<link rel="icon" href="img/icone.svg"><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="barre"><nav class="large" aria-label="Navigation principale">
+  <a class="marque" href="#haut"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 21a12 12 0 0 1 24 0M1 21h30"/><path class="plein" d="M10 21a6 6 0 0 1 12 0z"/></svg>Miqat</a>
+  <span class="liens"><a href="#asr">Asr</a><a href="#direct">En direct</a><a href="#fonctions">Fonctions</a></span>
+  <a class="bouton petit" href="#telecharger">Télécharger</a>
+</nav></header>
+
+<main id="haut">
+<section class="hero large">
+  <h1>L'heure de chaque prière.</h1>
+  <p class="intro">Miqat affiche les horaires en temps réel sur ton PC, te dit combien de temps il reste et t'appelle à la prière.</p>
+  <p class="actions"><a class="bouton" href="#telecharger">Télécharger pour Windows</a><a class="lien" href="#direct">Voir les horaires en direct</a></p>
+  <figure class="fenetre"><figcaption><span>Miqat</span><i aria-hidden="true"><svg viewBox="0 0 60 12"><path d="M2 6h9M25 1.5h9v9h-9zM49 1.5l9 9m0-9-9 9"/></svg></i></figcaption>
+  <img src="img/jour.webp" width="2080" height="1440" alt="Miqat en milieu de journée à Paris : compte à rebours jusqu'à Asr et liste de tous les horaires"></figure>
+</section>
+
+<section id="asr" class="bande"><div class="large deux">
+  <div><h2>Asr, avant qu'il soit trop tard.</h2>
+  <p>Miqat ne donne pas seulement l'heure d'entrée. Il indique le dernier délai, quand le soleil commence à jaunir, et te prévient quand il est atteint.</p>
+  <p>La même attention vaut pour Fajr avant le chourouk, et pour Isha avant minuit islamique.</p></div>
+  <figure class="rogne"><img src="img/asr.webp" width="924" height="810" alt="Liste des horaires dans Miqat : Asr en cours, dernier délai à 16:39, Maghrib à 16:59"></figure>
+  <div class="frise" role="img" aria-label="Le 26 décembre à Paris : Asr entre à 14:42, dernier délai à 16:39, Maghrib à 16:59">
+    <div class="trait"><span style="flex:117"></span><span class="fin" style="flex:20"></span></div>
+    <ul><li><b>14:42</b>Asr entre</li><li><b>16:39</b>Dernier délai</li><li><b>16:59</b>Maghrib</li></ul>
+    <small>Exemple : Paris, 26 décembre. Le délai se règle de 5 à 60 minutes avant Maghrib.</small>
+  </div>
+</div></section>
+
+<section id="direct" class="large">
+  <div class="tete"><h2>En ce moment.</h2><label for="ville">Ville <select id="ville"></select></label></div>
+  <p class="intro gauche">Ce ne sont pas des captures : cette page utilise le même calcul que l'application.</p>
+  <div class="live">
+    <div class="compte"><p id="prochaine">&nbsp;</p><p id="rebours" role="timer">0:00:00</p><p id="phrase"></p></div>
+    <svg id="courbe" aria-hidden="true"></svg>
+    <ol id="heures"></ol>
+  </div>
+</section>
+
+<section id="fonctions" class="bande"><div class="large">
+  <h2>Tout ce qu'il faut. Rien de plus.</h2>
+  <div class="grille">
+    <article class="grand"><div><h3>Le mois entier, d'un coup d'œil</h3><p>Chaque jour, chaque horaire, y compris le délai de Asr et minuit.</p></div><img loading="lazy" src="img/mois.webp" width="1386" height="900" alt="Tableau des horaires de décembre 2026"></article>
+    <article class="grand"><div><h3>Calé sur ta mosquée</h3><p>17 méthodes de calcul, des angles personnalisés, Asr standard ou hanafite, et un ajustement à la minute pour chaque prière.</p></div><img loading="lazy" src="img/reglages.webp" width="924" height="600" alt="Réglages de la méthode de calcul"></article>
+    <article><h3>Sans internet</h3><p>Les horaires sont calculés sur ton PC, à partir de la position du soleil. Ta ville et tes réglages y restent.</p></article>
+    <article><h3>135 000 villes</h3><p>De Paris à Tizi Ouzou. Ta commune n'y est pas ? Entre ses coordonnées.</p></article>
+    <article><h3>L'adhan que tu aimes</h3><p>Un carillon discret par défaut, ou ton propre fichier audio. Volume réglable, Fajr silencieux si tu veux.</p></article>
+    <article><h3>Un rappel avant l'heure</h3><p>Une notification dix minutes avant, puis au moment de l'adhan. À toi de choisir l'avance.</p></article>
+    <article><h3>Toujours là</h3><p>Miqat démarre avec Windows et reste près de l'horloge, même fenêtre fermée.</p></article>
+    <article><h3>Et la nuit aussi</h3><p>Minuit islamique, dernier tiers de la nuit, date hégirienne et direction de la qibla.</p></article>
+  </div>
+</div></section>
+
+<section id="telecharger" class="large">
+  <h2>Télécharger Miqat.</h2>
+  <div class="onglets" role="tablist" aria-label="Plateforme">
+    <button role="tab" id="t-windows" aria-controls="p-windows" aria-selected="true">Windows<small>Disponible</small></button>
+    <button role="tab" id="t-android" aria-controls="p-android" aria-selected="false" tabindex="-1">Android<small>Prochainement</small></button>
+    <button role="tab" id="t-ios" aria-controls="p-ios" aria-selected="false" tabindex="-1">iOS<small>Prochainement</small></button>
+  </div>
+  <div class="panneau deux" role="tabpanel" id="p-windows" aria-labelledby="t-windows">
+    <div><h3>Miqat pour Windows</h3><p>Windows 10 et 11, 64 bits. 115 Mo.</p>
+      <a class="bouton" id="dl" href="https://github.com/hatmantrv-netizen/miqat/releases/latest/download/Miqat.exe">Télécharger Miqat.exe</a></div>
+    <ol class="etapes"><li>Ouvre <b>Miqat.exe</b> depuis tes téléchargements.</li><li>Choisis « Juste pour moi », puis Installer.</li><li>Tape le nom de ta ville. C'est prêt.</li></ol>
+    <details><summary>Windows affiche un avertissement ?</summary><p>Miqat n'a pas encore de signature numérique, donc Windows peut signaler un éditeur inconnu. Si la fenêtre « Windows a protégé votre ordinateur » s'ouvre, choisis Informations complémentaires, puis Exécuter quand même. Si le Contrôle intelligent des applications est activé, il peut refuser l'installation.</p><p>Dans cette première version, l'application apparaît dans Windows sous le nom « Horaires de prière ».</p></details>
+  </div>
+  <div class="panneau" role="tabpanel" id="p-android" aria-labelledby="t-android" hidden><h3>Miqat pour Android</h3><p>Disponible prochainement.</p></div>
+  <div class="panneau" role="tabpanel" id="p-ios" aria-labelledby="t-ios" hidden><h3>Miqat pour iOS</h3><p>Disponible prochainement.</p></div>
+</section>
+</main>
+
+<footer class="large"><p><b>Miqat</b>, de l'arabe <span lang="ar" dir="rtl">ميقات</span> : le temps fixé.</p>
+<p>Les horaires sont calculés. En cas de doute, suis ceux de ta mosquée. Calculs : bibliothèque Adhan. Villes : GeoNames (CC BY 4.0).</p></footer>
+<script src="js/adhan.js"></script><script src="js/horaires.js"></script><script src="js/site.js"></script>
+</body></html>
